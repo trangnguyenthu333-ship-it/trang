@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Digital Portfolio - Nguyễn Thu Trang" />
+  <title>Nguyễn Thu Trang · Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/tet.css" />
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+
+  <header class="topnav">
+    <button class="brand" data-page="home">
+      <span class="brand-dot">✦</span>
+      <span>Thu Trang</span>
+    </button>
+    <nav class="nav-pills">
+      <button class="pill active" data-page="home">Trang chủ</button>
+      <button class="pill" data-page="projects">Bài tập</button>
+      <button class="pill" data-page="summary">Tổng kết</button>
+      <button class="pill" data-page="thanks">Cảm ơn</button>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button data-page="home">Trang chủ</button>
+    <button data-page="projects">Bài tập</button>
+    <button data-page="summary">Tổng kết</button>
+    <button data-page="thanks">Cảm ơn</button>
+  </div>
+
+  <main class="main">
+    <!-- HOME -->
+    <section class="page page-home active" id="page-home">
+      <div class="tet-banner">
+        <div>
+          <p class="tet-title" id="tetTitle">🧧 Đếm ngược tới Tết Đinh Mùi</p>
+          <p class="tet-sub">Mùng 1 Tết · 06/02/2027</p>
+        </div>
+        <div class="tet-clock"><div class="tet-box"><strong id="tetD">--</strong><span>ngày</span></div><div class="tet-box"><strong id="tetH">--</strong><span>giờ</span></div><div class="tet-box"><strong id="tetM">--</strong><span>phút</span></div><div class="tet-box"><strong id="tetS">--</strong><span>giây</span></div></div>
+      </div>
+      <div class="hero">
+        <div class="hero-text">
+          <p class="hello">Xin chào ✨</p>
+          <h1>Mình là <span class="highlight">Nguyễn Thu Trang</span></h1>
+          <p class="role">Sinh viên Kế toán – Kiểm toán · UEB – VNU</p>
+          <p class="intro">
+            Portfolio này là góc nhỏ mình lưu lại hành trình học môn
+            <strong>Nhập môn Công nghệ số & Ứng dụng AI</strong> —
+            từ những thao tác cơ bản đến việc dùng AI một cách có trách nhiệm.
+          </p>
+          <div class="chips">
+            <span class="chip">🎬 Xem phim</span>
+            <span class="chip">✈️ Du lịch</span>
+            <span class="chip">🎵 Nghe nhạc</span>
+          </div>
+          <div class="hero-actions">
+            <button class="btn-main" data-page="projects">Khám phá bài tập →</button>
+            <button class="btn-soft" data-page="summary">Xem tổng kết</button>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-photo">
+            <img src="images/avatar.jpg" alt="Ảnh Nguyễn Thu Trang">
+          </div>
+          <h3>Nguyễn Thu Trang</h3>
+          <p class="card-sub">MSSV 26052719</p>
+          <div class="info-rows">
+            <div class="info-row"><span>🏫</span> UEB · ĐHQGHN</div>
+            <div class="info-row"><span>📧</span> 26052719@vnu.edu.vn</div>
+            <div class="info-row"><span>📚</span> Kế toán – Kiểm toán</div>
+          </div>
+          <div class="mini-stats">
+            <div class="stat"><strong>06</strong><span>bài tập</span></div>
+            <div class="stat"><strong>AI</strong><span>có trách nhiệm</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-block">
+        <p class="label">✦ Mục tiêu Portfolio</p>
+        <h2 class="block-title">Vì sao mình làm Portfolio này?</h2>
+        <div class="goal-grid">
+          <div class="goal-card">
+            <span class="goal-icon">📦</span>
+            <h4>Lưu trữ sản phẩm</h4>
+            <p>Gom lại các bài tập đã làm thành một nơi dễ xem, dễ chia sẻ.</p>
+          </div>
+          <div class="goal-card">
+            <span class="goal-icon">🛠️</span>
+            <h4>Thể hiện kỹ năng số</h4>
+            <p>Cho thấy mình đã học và thực hành những kỹ năng công nghệ số cơ bản.</p>
+          </div>
+          <div class="goal-card">
+            <span class="goal-icon">🌱</span>
+            <h4>Định hướng phát triển</h4>
+            <p>Ghi lại hành trình để nhìn lại và tiếp tục phát triển trong tương lai.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-block">
+        <p class="label">✦ Hành trình nhanh</p>
+        <h2 class="block-title">Từ kỹ năng cơ bản đến AI có trách nhiệm</h2>
+        <div class="journey">
+          <div class="journey-step"><span class="j-num">1</span><p>Quản lý tệp & thư mục</p></div>
+          <div class="journey-arrow">→</div>
+          <div class="journey-step"><span class="j-num">2</span><p>Tìm kiếm học thuật</p></div>
+          <div class="journey-arrow">→</div>
+          <div class="journey-step"><span class="j-num">3</span><p>Viết Prompt</p></div>
+          <div class="journey-arrow">→</div>
+          <div class="journey-step"><span class="j-num">4</span><p>Hợp tác online</p></div>
+          <div class="journey-arrow">→</div>
+          <div class="journey-step"><span class="j-num">5</span><p>Sáng tạo với AI</p></div>
+          <div class="journey-arrow">→</div>
+          <div class="journey-step"><span class="j-num">6</span><p>AI có trách nhiệm</p></div>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <span class="page-nav-hint">Tiếp theo</span>
+        <button class="btn-main" data-page="projects">Sang trang Bài tập →</button>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="page page-projects" id="page-projects">
+      <div class="section-head">
+        <p class="label">✦ Các bài thực hành</p>
+        <h2>Sáu dấu ấn, một <span class="highlight">hành trình khám phá</span></h2>
+        <p class="sub">
+          Mỗi bài tập là một trải nghiệm mới, nơi mình thử nghiệm, học hỏi và từng bước làm chủ những công cụ công nghệ số.
+          Cùng nhìn lại những sản phẩm được tạo nên từ hành trình ấy.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card c1">
+          <div class="card-top"><span class="emoji">📁</span><span class="num">01</span></div>
+          <h3>Quản lý tệp & thư mục</h3>
+          <p>Tổ chức cấu trúc thư mục gọn gàng và đặt tên tệp khoa học, có ảnh minh họa.</p>
+          <div class="tags"><span>File</span><span>Folder</span></div>
+          <a href="https://docs.google.com/document/d/1UpPvpAAzXRFFjnNmR-1hSP_AN-i88fSqhXAK_Qh98AA/edit?usp=sharing" target="_blank" rel="noopener">Xem báo cáo →</a>
+        </article>
+        <article class="card c2">
+          <div class="card-top"><span class="emoji">🔍</span><span class="num">02</span></div>
+          <h3>Tìm kiếm thông tin học thuật</h3>
+          <p>Dùng toán tử nâng cao để tìm nguồn, rồi đánh giá độ tin cậy của từng nguồn.</p>
+          <div class="tags"><span>Search</span><span>Nguồn tin</span></div>
+          <a href="https://docs.google.com/document/d/1rgJKvu8oiTfXgLRTkehmAbAwu-mflky7z3R0Yv6qXjk/edit?usp=sharing" target="_blank" rel="noopener">Xem báo cáo →</a>
+        </article>
+        <article class="card c3">
+          <div class="card-top"><span class="emoji">✍️</span><span class="num">03</span></div>
+          <h3>Viết Prompt hiệu quả</h3>
+          <p>So sánh prompt cũ – prompt mới và xem AI trả lời khác nhau thế nào.</p>
+          <div class="tags"><span>Prompt</span><span>AI</span></div>
+          <a href="https://docs.google.com/document/d/1_KY2W7DlBfQwNsHaKQR5ztse02Q64kxfjgWr0U3iDo0/edit?usp=sharing" target="_blank" rel="noopener">Xem báo cáo →</a>
+        </article>
+        <article class="card c4">
+          <div class="card-top"><span class="emoji">🤝</span><span class="num">04</span></div>
+          <h3>Hợp tác trực tuyến</h3>
+          <p>Dùng công cụ số để làm việc nhóm, phân công và theo dõi tiến độ cùng nhau.</p>
+          <div class="tags"><span>Teamwork</span><span>Online</span></div>
+          <a href="https://docs.google.com/document/d/1UUK2zs6t2JfKCgfcu6KjPvDB65B7k_MP7RI7gOGf-yQ/edit?usp=sharing" target="_blank" rel="noopener">Xem báo cáo →</a>
+        </article>
+        <article class="card c5">
+          <div class="card-top"><span class="emoji">🎨</span><span class="num">05</span></div>
+          <h3>Sáng tạo nội dung với AI</h3>
+          <p>Tạo sản phẩm số (ảnh / video / bài viết) với sự hỗ trợ của AI tạo sinh.</p>
+          <div class="tags"><span>Creative</span><span>GenAI</span></div>
+          <a href="https://docs.google.com/document/d/1goxo1Dg_uaRr6drhUI6g9N4-_bH_G4BaDDUCZPInCzU/edit?usp=sharing" target="_blank" rel="noopener">Xem báo cáo →</a>
+        </article>
+        <article class="card c6">
+          <div class="card-top"><span class="emoji">⚖️</span><span class="num">06</span></div>
+          <h3>AI có trách nhiệm</h3>
+          <p>Xây dựng bộ nguyên tắc cá nhân khi dùng AI trong học tập và nghiên cứu.</p>
+          <div class="tags"><span>Ethics</span><span>Responsibility</span></div>
+          <a href="https://docs.google.com/document/d/19xqvAY-v3s8Uut8x-0UJk296hfkNmisQb8U3RUiMlCk/edit?usp=sharing" target="_blank" rel="noopener">Xem báo cáo →</a>
+        </article>
+      </div>
+
+      <div class="page-nav page-nav-split">
+        <button class="btn-soft" data-page="home">← Về Trang chủ</button>
+        <button class="btn-main" data-page="summary">Sang trang Tổng kết →</button>
+      </div>
+    </section>
+
+    <!-- SUMMARY -->
+    <section class="page page-summary" id="page-summary">
+      <div class="section-head">
+        <p class="label">✦ Suy ngẫm</p>
+        <h2>Học từ trải nghiệm, <span class="highlight">trưởng thành qua từng sản phẩm</span></h2>
+        <p class="sub">
+          Điều giá trị nhất không chỉ nằm ở những gì mình hoàn thành, mà còn ở những kiến thức,
+          kỹ năng và góc nhìn mới mình tích lũy sau mỗi lần thực hành.
+        </p>
+      </div>
+
+      <div class="summary-layout">
+        <div class="learn-list">
+          <div class="learn-item">
+            <span class="learn-icon">🧠</span>
+            <div>
+              <h4>Tư duy học thuật</h4>
+              <p>Biết tìm kiếm có chiến lược và đánh giá nguồn tin trước khi dùng.</p>
+            </div>
+          </div>
+          <div class="learn-item">
+            <span class="learn-icon">💬</span>
+            <div>
+              <h4>Làm việc cùng nhau</h4>
+              <p>Phối hợp online, phân việc rõ ràng và giữ tiến độ nhóm.</p>
+            </div>
+          </div>
+          <div class="learn-item">
+            <span class="learn-icon">✨</span>
+            <div>
+              <h4>Sáng tạo cùng AI</h4>
+              <p>Dùng AI như trợ lý, không để AI thay mình suy nghĩ.</p>
+            </div>
+          </div>
+          <div class="learn-item">
+            <span class="learn-icon">🌱</span>
+            <div>
+              <h4>Trách nhiệm số</h4>
+              <p>Xây nguyên tắc cá nhân để dùng AI trung thực và có đạo đức.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="quote-box">
+          <p class="quote-label">LỜI KẾT HÀNH TRÌNH</p>
+          <blockquote>
+            “Công nghệ chỉ thật sự có ý nghĩa khi giúp mình học sâu hơn,
+            làm việc rõ ràng hơn và hành động có trách nhiệm hơn.”
+          </blockquote>
+          <p class="quote-text">
+            Lúc mới bắt đầu, mình hơi lúng túng với việc chọn nguồn, viết prompt
+            và sắp xếp lại tất cả vào một Portfolio. Nhưng chính những lần “làm chưa đúng”
+            đó lại giúp mình hiểu rõ hơn cách học trong môi trường số.
+          </p>
+          <p class="quote-text">
+            Điều mình thích nhất là được thử viết prompt và xây nguyên tắc dùng AI.
+            Thách thức lớn nhất là giữ được sự trung thực khi công nghệ hỗ trợ quá mạnh.
+            Mình sẽ mang những bài học này theo trong các môn học tiếp theo và trong
+            nghề Kế toán – Kiểm toán sau này.
+          </p>
+        </div>
+      </div>
+
+      <div class="page-nav page-nav-split">
+        <button class="btn-soft" data-page="projects">← Về Bài tập</button>
+        <button class="btn-main" data-page="thanks">Sang trang Cảm ơn →</button>
+      </div>
+    </section>
+
+    <!-- THANKS -->
+    <section class="page page-thanks" id="page-thanks">
+      <div class="thanks-box">
+        <p class="label">✦ Lời cảm ơn</p>
+        <h2>Khép lại một chặng đường,<br><span class="highlight">mở ra hành trình mới</span></h2>
+        <p>
+          Cảm ơn thầy cô đã truyền cảm hứng và đồng hành trong suốt học phần
+          <strong>Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</strong>.
+        </p>
+        <p>
+          Cảm ơn các bạn cùng lớp đã chia sẻ, góp ý và cùng nhau hoàn thành các bài tập.
+        </p>
+        <p>
+          Portfolio này là dấu mốc nhỏ đầu tiên của mình trên hành trình làm việc với
+          công nghệ số. Mình sẽ tiếp tục học, thực hành và phát triển những kỹ năng đã có.
+        </p>
+        <div class="sign">
+          <p>Với tình cảm chân thành,</p>
+          <p class="sign-name">Nguyễn Thu Trang</p>
+          <p class="sign-meta">MSSV 26052719 · Kế toán – Kiểm toán · UEB – VNU</p>
+        </div>
+      </div>
+
+      <div class="page-nav page-nav-split">
+        <button class="btn-soft" data-page="summary">← Về Tổng kết</button>
+        <button class="btn-main" data-page="home">Về Trang chủ ✨</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Made with care by Thu Trang · 2026</span>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/tet.js"></script>
+</body>
+</html>

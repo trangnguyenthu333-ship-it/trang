@@ -1,0 +1,30 @@
+/* Giao diện Tết: xoá dòng link tet.css trong index.html để về giao diện cũ */
+:root {
+  --bg:#fff8f0; --text:#4a1f1a; --muted:#80564c; --blue:#d63a3a; --blue-dark:#ad2424;
+  --blue-soft:#ffecE4; --blue-light:#ffc9ae; --border:#f7d9c4;
+  --shadow:0 12px 36px -12px rgba(214,58,58,.22);
+}
+.b1{background:#ffd1d9}.b2{background:#ffe59a}.b3{background:#ffd8c2}
+.btn-main,.brand-dot{background:linear-gradient(135deg,#ee5a4f,#c92f2f);box-shadow:0 8px 22px rgba(214,58,58,.3)}
+.btn-main:hover{box-shadow:0 12px 28px rgba(214,58,58,.4)}
+.hero-card::before,.card::before,.thanks-box::before{background:linear-gradient(90deg,#f6b93b,#ffe08a,#f6b93b)}
+.hero-card{border:2px solid #ffd36b}
+.hero-photo{box-shadow:0 12px 28px -8px rgba(214,58,58,.35)}
+.stat{background:#fffaf0}
+.quote-box{background:linear-gradient(155deg,#d63a3a,#a82222);box-shadow:0 16px 44px rgba(214,58,58,.3)}
+.quote-label{color:#ffe08a}.quote-text{color:#ffe9dc}
+.topnav.scrolled{box-shadow:0 4px 20px rgba(214,58,58,.1)}
+
+.tet-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
+  margin-bottom:28px;padding:16px 22px;border-radius:24px;color:#fff;
+  background:linear-gradient(135deg,#e14b42,#b92727);border:2px dashed #ffd36b;box-shadow:var(--shadow)}
+.tet-title{font-family:var(--font-display);font-weight:800;font-size:1.2rem;color:#ffe08a}
+.tet-sub{font-size:13px}
+.tet-clock{display:flex;gap:8px}
+.tet-box{min-width:66px;padding:8px 6px;text-align:center;border-radius:14px;background:#fff8e6;color:#b92727}
+.tet-box strong{display:block;font-family:var(--font-display);font-size:1.5rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.tet-box span{font-size:11px}
+.petal{position:fixed;top:-30px;z-index:2;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(360deg)}}
+@media (max-width:640px){.tet-banner{justify-content:center;text-align:center}.tet-box{min-width:60px}}
+@media (prefers-reduced-motion:reduce){.petal{display:none}}
